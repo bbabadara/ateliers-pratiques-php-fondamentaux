@@ -70,3 +70,34 @@ php atelier-04-php-console-cli/exercice-guide/mon_script.php
 ```
 
 ---
+
+## 🔗 Parcours et liens vers les autres cours
+
+Ce cours fait partie d'un ensemble de 6 supports pédagogiques disponibles dans le dossier parent `cours-php/`.
+
+| Cours | Dossier | Thème principal | Niveau |
+|-------|---------|-----------------|--------|
+| **PHP POO → Laravel** | `cours-php/` | POO, architecture type Laravel, API REST, projet bibliothèque | Débutant → Avancé |
+| **Java** | `cours-java/` | POO, architecture en couches, Spring Boot, MVC, JPA, API REST, Security | Intermédiaire → Avancé |
+| **Python** | `cours-python/` | POO, architecture en couches console, Flask, SQLAlchemy, API REST, Django | Intermédiaire → Avancé |
+| **UML** | `cours-uml/` | Cas d'utilisation, classes, séquences, activités, états, composants, déploiement (StarUML) | Conception |
+| **MERISE** | `cours-merise/` | MCD, MLD, MPD, MCT, MLT, MOT | Conception |
+
+### 🗺️ Parcours suggéré depuis ce cours
+
+1. **PHP POO → Laravel** — pour approfondir la POO et découvrir l'architecture type Laravel
+2. **Java** — pour découvrir Spring Boot et l'architecture en couches professionnelle
+3. **Python** — pour découvrir Flask et Django
+4. **UML / MERISE** — pour modéliser avant de coder (conception)
+
+### 🏗️ Projet interconnecté
+
+Un **projet transversal Médiathèque complète** assemble tous les cours :
+- API REST Java (Spring Boot)
+- Interface web PHP procédural (consomme l'API Java)
+- Scripts Python d'automatisation
+- Conception UML et MERISE
+
+Voir : `../projet-intercours/README.md`
+
+---

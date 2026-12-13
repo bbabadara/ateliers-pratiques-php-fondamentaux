@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portail — Cours PHP Fondamentaux → MVC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .card-link { transition: transform 0.2s, box-shadow 0.2s; }
+        .card-link:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen">
+
+    <header class="bg-indigo-700 text-white">
+        <div class="max-w-5xl mx-auto px-6 py-12">
+            <p class="text-indigo-200 text-sm font-semibold uppercase tracking-wider">Cours de programmation PHP</p>
+            <h1 class="text-3xl sm:text-4xl font-bold mt-2">PHP Fondamentaux → Procédural → Single Page → MVC</h1>
+            <p class="mt-3 text-indigo-100">Apprenez PHP sans POO ni framework : syntaxe de base, console CLI, programmation procédurale, applications à page unique et architecture MVC "maison". Fil rouge : bibliothèque numérique.</p>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+        <h2 class="text-xl font-bold text-slate-700 mb-6">Choisissez votre atelier</h2>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- Phase 1 : Fondamentaux -->
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4">🟦 Phase 1 — Fondamentaux PHP</div>
+
+            <a href="atelier-00-installation-premier-script/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">00</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Installation et premier script</h3>
+                <p class="mt-1 text-sm text-slate-500"><?php echo '<?php'; ?>, echo, serveur web, XAMPP</p>
+            </a>
+
+            <a href="atelier-01-variables-types-operateurs/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">01</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Variables, types et opérateurs</h3>
+                <p class="mt-1 text-sm text-slate-500">$var, types dynamiques, calculs, casts</p>
+            </a>
+
+            <a href="atelier-02-structures-controle/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">02</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Structures de contrôle</h3>
+                <p class="mt-1 text-sm text-slate-500">if/else, switch, boucles for/while</p>
+            </a>
+
+            <a href="atelier-03-fonctions-tableaux/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">03</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Fonctions et tableaux</h3>
+                <p class="mt-1 text-sm text-slate-500">function, array, foreach, portée des variables</p>
+            </a>
+
+            <!-- Phase 2 : Console et Procédural -->
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4 mt-6">🟦 Phase 2 — Console et Programmation Procédurale</div>
+
+            <a href="atelier-04-php-console-cli/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">04</span>
+                <h3 class="mt-3 font-semibold text-slate-800">PHP en console (CLI)</h3>
+                <p class="mt-1 text-sm text-slate-500">php -f, $argv, $argc, scripts en ligne de commande</p>
+            </a>
+
+            <a href="atelier-05-programmation-procedurale/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">05</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Programmation procédurale</h3>
+                <p class="mt-1 text-sm text-slate-500">include, require, fonctions utilitaires, organisation de fichiers</p>
+            </a>
+
+            <a href="atelier-06-formulaires-sessions/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">06</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Formulaires et sessions</h3>
+                <p class="mt-1 text-sm text-slate-500">$_GET, $_POST, $_SESSION, gestion d'état</p>
+            </a>
+
+            <a href="atelier-07-pdo-base-donnees/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">07</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Base de données avec PDO</h3>
+                <p class="mt-1 text-sm text-slate-500">Connexion, requêtes, requêtes préparées, fetch</p>
+            </a>
+
+            <a href="atelier-08-fichiers-upload/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">08</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Fichiers et upload</h3>
+                <p class="mt-1 text-sm text-slate-500">fopen, file_get_contents, $_FILES, move_uploaded_file</p>
+            </a>
+
+            <a href="atelier-09-securite-validation/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">09</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Sécurité et validation</h3>
+                <p class="mt-1 text-sm text-slate-500">filter_var, hachage, XSS, injection SQL, CSRF</p>
+            </a>
+
+            <!-- Phase 3 : Single Page et MVC -->
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4 mt-6">🟦 Phase 3 — Single Page et MVC Maison</div>
+
+            <a href="atelier-10-single-page-application/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">10</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Single Page Application</h3>
+                <p class="mt-1 text-sm text-slate-500">Une page PHP, plusieurs vues, paramètres d'URL, AJAX</p>
+            </a>
+
+            <a href="atelier-11-mvc-introduction/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">11</span>
+                <h3 class="mt-3 font-semibold text-slate-800">MVC maison (introduction)</h3>
+                <p class="mt-1 text-sm text-slate-500">Contrôleur, Modèle, Vue, routage manuel, séparation des rôles</p>
+            </a>
+
+            <a href="atelier-12-mvc-complet/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 font-bold text-sm">12</span>
+                <h3 class="mt-3 font-semibold text-slate-800">MVC complet</h3>
+                <p class="mt-1 text-sm text-slate-500">Application bibliothèque avec routes, contrôleurs, vues</p>
+            </a>
+
+            <div class="mt-10 bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                <h2 class="text-lg font-bold text-slate-700">🏛️ Projet final — Bibliothèque numérique (Procédural + MVC)</h2>
+                <p class="mt-2 text-slate-600">Application complète : utilisateurs, livres, catégories, emprunts, authentification, interface en single page et architecture MVC.</p>
+                <a href="projet-final/README.md" class="mt-4 inline-block bg-indigo-600 text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-indigo-700 transition">Voir le projet final</a>
+            </div>
+
+            <p class="mt-10 text-center text-sm text-slate-400">
+                Prérequis : XAMPP / WAMP / Laragon avec PHP 8+. Atelier 04 utilisable en console avec `php`.
+            </p>
+        </div>
+    </main>
+
+</body>
+</html>

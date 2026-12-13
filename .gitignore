@@ -1,0 +1,6 @@
+*.log
+*.sql
+uploads/
+*.tmp
+.idea/
+.vscode/
